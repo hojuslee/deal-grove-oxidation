@@ -1,0 +1,6 @@
+# install necessary packages to run the model
+
+numpy # mathematical calculations and operations
+matplotlib # graph and relationship plotting
+scipy # scientific algorithm
+jupyter # experiment documentation
